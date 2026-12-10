@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "1.1",
+  "description": "Local verified manufacturer guidance repository for UC HomeCare AI. Only reviewed official manufacturer entries are marked verified.",
+  "entries": [
+    {
+      "id": "KB01",
+      "manufacturer": "Samsung",
+      "applianceCategory": "washing_machine",
+      "applianceSubtype": "Washing machine",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "General manufacturer guidance, applicable models only.",
+      "intentTags": [
+        "Maintenance assessment",
+        "Troubleshooting"
+      ],
+      "applicableGuidance": [
+        "Eco Drum Clean is a routine cleaning function.",
+        "Samsung's general guidance recommends using it after 40 wash cycles on applicable machines.",
+        "The drum must be empty during the cleaning cycle.",
+        "Follow the exact model's user manual before performing maintenance."
+      ],
+      "officialSourceUrl": "https://www.samsung.com/in/support/home-appliances/washing-machine-maintenance-tips/",
+      "verificationDate": "2026-12-10",
+      "verified": true
+    },
+    {
+      "id": "KB02",
+      "manufacturer": "Samsung",
+      "applianceCategory": "washing_machine",
+      "applianceSubtype": "Washing machine",
+      "modelNumber": "WW80T504DAN/IM",
+      "guidanceScope": "model_support",
+      "scopeDescription": "Official model support page and manual availability.",
+      "intentTags": [
+        "Maintenance assessment",
+        "Troubleshooting"
+      ],
+      "applicableGuidance": [
+        "Direct customers to the official product support page for model-specific maintenance and troubleshooting instructions.",
+        "Do not claim that the complete model manual has been reviewed.",
+        "Confirm the full model suffix before providing variant-specific instructions."
+      ],
+      "officialSourceUrl": "https://www.samsung.com/in/support/model/WW80T504DAN/IM/",
+      "verificationDate": "2026-12-10",
+      "verified": true
+    },
+    {
+      "id": "KB03",
+      "manufacturer": "LG",
+      "applianceCategory": "air_conditioner",
+      "applianceSubtype": "Air conditioner",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "General manufacturer troubleshooting guidance.",
+      "intentTags": [
+        "Troubleshooting",
+        "Maintenance assessment"
+      ],
+      "applicableGuidance": [
+        "Incorrect operating mode and obstructed air filters are possible contributors to reduced cooling.",
+        "Confirm the cooling mode and temperature settings.",
+        "Inspect accessible filters only when the appliance is safely switched off and the manufacturer's instructions permit it.",
+        "Follow the model manual for filter cleaning."
+      ],
+      "officialSourceUrl": "https://www.lg.com/in/support/order-support/frequently-asked-questions/",
+      "verificationDate": "2026-12-10",
+      "verified": true
+    },
+    {
+      "id": "KB04",
+      "manufacturer": "Samsung",
+      "applianceCategory": "washing_machine",
+      "applianceSubtype": "Front-load washing machine",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "Applicable models with Drum Clean+.",
+      "intentTags": [
+        "Maintenance assessment",
+        "Troubleshooting"
+      ],
+      "applicableGuidance": [
+        "Samsung recommends an empty drum-cleaning cycle after 40 washes for applicable Drum Clean+ models.",
+        "Available cycles and their instructions vary by model."
+      ],
+      "officialSourceUrl": "https://www.samsung.com/in/support/home-appliances/what-is-the-load-capacity-for-each-washing-cycle-in-my-front-load-washing-machine/",
+      "verificationDate": "2026-12-10",
+      "verified": true
+    },
+    {
+      "id": "ac-daikin-unverified",
+      "manufacturer": "Daikin",
+      "applianceCategory": "air_conditioner",
+      "applianceSubtype": "Air conditioner",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    },
+    {
+      "id": "ac-samsung-unverified",
+      "manufacturer": "Samsung",
+      "applianceCategory": "air_conditioner",
+      "applianceSubtype": "Air conditioner",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    },
+    {
+      "id": "wm-bosch-unverified",
+      "manufacturer": "Bosch",
+      "applianceCategory": "washing_machine",
+      "applianceSubtype": "Washing machine",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    },
+    {
+      "id": "wm-lg-unverified",
+      "manufacturer": "LG",
+      "applianceCategory": "washing_machine",
+      "applianceSubtype": "Washing machine",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    },
+    {
+      "id": "wm-whirlpool-unverified",
+      "manufacturer": "Whirlpool",
+      "applianceCategory": "washing_machine",
+      "applianceSubtype": "Washing machine",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    },
+    {
+      "id": "KB05",
+      "manufacturer": "Kent",
+      "applianceCategory": "water_purifier",
+      "applianceSubtype": "RO water purifier",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "General manufacturer guidance, applicable Kent RO models only.",
+      "intentTags": [
+        "Maintenance assessment",
+        "Troubleshooting"
+      ],
+      "applicableGuidance": [
+        "Multi-stage RO systems rely on a pre-filtration stage to trap sand, silt, and coarse particulates and protect the inner RO membrane from damage.",
+        "Filter and membrane cleaning or replacement needs depend on input water quality, usage, filter indicators, and symptoms; follow the exact model's user manual rather than assuming one fixed schedule for every home.",
+        "Do not certify purified water as safe solely from visual clarity, taste, or TDS readings."
+      ],
+      "officialSourceUrl": "https://www.kent.co.in/blogs/blog/maintaining-your-ro-water-purifier",
+      "verificationDate": "2026-12-10",
+      "verified": true
+    },
+    {
+      "id": "KB06",
+      "manufacturer": "Livpure",
+      "applianceCategory": "water_purifier",
+      "applianceSubtype": "RO / UV water purifier",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "General manufacturer troubleshooting guidance, applicable Livpure models only.",
+      "intentTags": [
+        "Troubleshooting",
+        "Maintenance assessment"
+      ],
+      "applicableGuidance": [
+        "Slow water flow or an RO tank failing to fill can result from inadequate inlet water pressure or a clogged RO membrane or filter.",
+        "Water leakage is commonly linked to loose external fittings or a worn/damaged O-ring seal; visually inspect accessible external joints only and have a qualified technician replace internal seals or O-rings.",
+        "Check your exact model's user manual for model-specific error indicators and operating pressure requirements."
+      ],
+      "officialSourceUrl": "https://livpure.com/blogs/article/why-is-water-purifier-not-working-and-what-can-i-do-about-it",
+      "verificationDate": "2026-12-10",
+      "verified": true
+    },
+    {
+      "id": "KB07",
+      "manufacturer": "Livpure",
+      "applianceCategory": "water_purifier",
+      "applianceSubtype": "RO water purifier",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "General manufacturer maintenance and user-manual guidance, applicable models only.",
+      "intentTags": [
+        "Maintenance assessment",
+        "Troubleshooting"
+      ],
+      "applicableGuidance": [
+        "Read and follow your exact model's user manual for component care, error indicator meanings, and filter or cartridge replacement guidance.",
+        "Standard filter and membrane maintenance timing varies by model, usage, and raw water quality."
+      ],
+      "officialSourceUrl": "https://livpure.com/blogs/article/how-to-maintain-your-ro-water-purifier",
+      "verificationDate": "2026-12-10",
+      "verified": true
+    },
+    {
+      "id": "wp-aquaguard-unverified",
+      "manufacturer": "Aquaguard",
+      "applianceCategory": "water_purifier",
+      "applianceSubtype": "Water purifier",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    },
+    {
+      "id": "wp-pureit-unverified",
+      "manufacturer": "Pureit",
+      "applianceCategory": "water_purifier",
+      "applianceSubtype": "Water purifier",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    },
+    {
+      "id": "wp-bluestar-unverified",
+      "manufacturer": "Blue Star",
+      "applianceCategory": "water_purifier",
+      "applianceSubtype": "Water purifier",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    },
+    {
+      "id": "wp-aosmith-unverified",
+      "manufacturer": "AO Smith",
+      "applianceCategory": "water_purifier",
+      "applianceSubtype": "Water purifier",
+      "modelNumber": "",
+      "guidanceScope": "general",
+      "scopeDescription": "",
+      "intentTags": [],
+      "applicableGuidance": [],
+      "officialSourceUrl": "",
+      "verificationDate": "",
+      "verified": false
+    }
+  ]
+}

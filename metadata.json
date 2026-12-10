@@ -1,0 +1,6 @@
+{
+  "name": "UC HomeCare AI",
+  "description": "Home Maintenance & Troubleshooting Advisor for air conditioners, washing machines, and water purifiers (RO, UV, UF). Understand. Troubleshoot. Maintain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
